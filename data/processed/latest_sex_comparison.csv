@@ -1,0 +1,4 @@
+reporting_year,geography,geography_id,sex,cancer_type,population_structure,average_age_at_diagnosis,incidence_rate,age_ci_high,incidence_rate_ci_high,age_ci_low,incidence_rate_ci_low,new_cases
+2019,Canada,2021A000011124,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,67.5,599.7,67.6,602.2,67.5,597.2,219130.0
+2019,Canada,2021A000011124,Females,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,66.4,552.8,66.5,556.1,66.3,549.5,106730.0
+2019,Canada,2021A000011124,Males,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,68.6,662.1,68.6,666.0,68.5,658.2,112400.0

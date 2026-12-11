@@ -1,0 +1,60 @@
+reporting_year,geography,geography_id,sex,cancer_type,population_structure,average_age_at_diagnosis,incidence_rate,age_ci_high,incidence_rate_ci_high,age_ci_low,incidence_rate_ci_low,new_cases
+2019,Canada,2021A000011124,Both sexes,Lung and bronchus [C34.0-C34.9],2021 Census population structure,71.9,82.8,72.0,83.7,71.8,81.9,29940.0
+2019,Canada,2021A000011124,Both sexes,Breast [C50.0-C50.9],2021 Census population structure,63.7,75.8,63.8,76.7,63.6,74.9,27970.0
+2019,Canada,2021A000011124,Both sexes,Prostate [C61.9],2021 Census population structure,69.7,69.3,69.8,70.2,69.6,68.5,25170.0
+2019,Canada,2021A000011124,Both sexes,"Colon and rectum [C18.0-C18.9, C19.9, C20.9, C26.0]",2021 Census population structure,69.7,63.0,69.8,63.8,69.5,62.1,22980.0
+2019,Canada,2021A000011124,Both sexes,"Colon excluding rectum [C18.0-C18.9, C26.0]",2021 Census population structure,70.9,42.9,71.0,43.6,70.7,42.3,15635.0
+2019,Canada,2021A000011124,Both sexes,Urinary bladder (including in situ) [C67.0-C67.9],2021 Census population structure,72.7,30.4,72.9,30.9,72.5,29.8,10985.0
+2019,Canada,2021A000011124,Both sexes,Non-Hodgkin lymphoma,2021 Census population structure,67.1,27.2,67.3,27.7,66.8,26.7,9935.0
+2019,Canada,2021A000011124,Both sexes,"Melanomas of the skin [C44.0-C44.9, 8720-8790]",2021 Census population structure,65.5,24.2,65.7,24.7,65.2,23.7,8885.0
+2019,Canada,2021A000011124,Both sexes,"Other, ill-defined and unknown sites",2021 Census population structure,72.7,24.0,73.0,24.5,72.4,23.5,8730.0
+2019,Canada,2021A000011124,Both sexes,"Kidney and renal pelvis [C64.9, C65.9]",2021 Census population structure,65.8,20.0,66.0,20.5,65.5,19.6,7360.0
+2019,Canada,2021A000011124,Both sexes,"Rectum and rectosigmoid [C19.9, C20.9]",2021 Census population structure,67.1,20.0,67.4,20.5,66.9,19.6,7345.0
+2019,Canada,2021A000011124,Both sexes,Corpus uteri [C54.0-C54.9],2021 Census population structure,64.6,19.2,64.9,19.7,64.4,18.8,7085.0
+2019,Canada,2021A000011124,Both sexes,Pancreas [C25.0-C25.9],2021 Census population structure,71.9,17.0,72.2,17.4,71.7,16.6,6165.0
+2019,Canada,2021A000011124,Both sexes,Thyroid [C73.9],2021 Census population structure,52.8,16.4,53.1,16.8,52.4,16.0,6140.0
+2019,Canada,2021A000011124,Both sexes,Liver and intrahepatic bile ducts [C22.0-C22.1],2021 Census population structure,69.8,10.3,70.1,10.7,69.4,10.0,3765.0
+2019,Canada,2021A000011124,Both sexes,Stomach [C16.0-C16.9],2021 Census population structure,70.4,9.9,70.8,10.2,70.1,9.6,3600.0
+2019,Canada,2021A000011124,Both sexes,"Myeloma [9731, 9732, 9734]",2021 Census population structure,71.4,9.3,71.7,9.6,71.1,8.9,3360.0
+2019,Canada,2021A000011124,Both sexes,Liver [C22.0],2021 Census population structure,69.3,7.7,69.7,8.0,68.9,7.4,2810.0
+2019,Canada,2021A000011124,Both sexes,Brain [C71.0-C71.9],2021 Census population structure,58.8,7.7,59.5,8.0,58.2,7.4,2845.0
+2019,Canada,2021A000011124,Both sexes,Ovary [C56.9],2021 Census population structure,64.6,7.4,65.1,7.7,64.1,7.1,2720.0
+2019,Canada,2021A000011124,Both sexes,Esophagus [C15.0-C15.9],2021 Census population structure,70.2,6.5,70.5,6.7,69.8,6.2,2355.0
+2019,Canada,2021A000011124,Both sexes,"Chronic lymphocytic leukemia [C42.0, 9823; C42.1, 9823; C42.4, 9823]",2021 Census population structure,70.2,6.1,70.6,6.4,69.8,5.9,2235.0
+2019,Canada,2021A000011124,Both sexes,"Other digestive system [C24.0-C24.9, C26.8-C26.9, C48.0-C48.8]",2021 Census population structure,71.6,5.8,72.1,6.0,71.1,5.5,2095.0
+2019,Canada,2021A000011124,Both sexes,Tongue [C01.9-C02.9],2021 Census population structure,64.8,4.9,65.3,5.1,64.4,4.6,1790.0
+2019,Canada,2021A000011124,Both sexes,Cervix uteri [C53.0-C53.9],2021 Census population structure,50.2,4.6,50.9,4.8,49.6,4.4,1715.0
+2019,Canada,2021A000011124,Both sexes,"Acute myeloid leukemia [9840,9861,9865,9866,9867,9869,9871-9874,9877-9879,9895-9897,9898,9910,9911,9912,9920]",2021 Census population structure,66.0,4.2,66.8,4.4,65.2,4.0,1545.0
+2019,Canada,2021A000011124,Both sexes,"Other female genital system [C51.0-C51.9, C52.9, C57.0-C58.9]",2021 Census population structure,69.4,4.2,70.0,4.4,68.8,4.0,1540.0
+2019,Canada,2021A000011124,Both sexes,"Soft tissue (including heart) [C38.0, C47.0-C47.9, C49.0-C49.9]",2021 Census population structure,59.7,3.8,60.7,4.0,58.8,3.6,1415.0
+2019,Canada,2021A000011124,Both sexes,Small intestine [C17.0-C17.9],2021 Census population structure,67.6,3.5,68.2,3.6,67.0,3.3,1260.0
+2019,Canada,2021A000011124,Both sexes,Testis [C62.0-C62.9],2021 Census population structure,37.3,3.1,37.9,3.2,36.8,2.9,1155.0
+2019,Canada,2021A000011124,Both sexes,"Other oral cavity and pharynx [C09.0-C09.9, C14.0-C14.8]",2021 Census population structure,64.2,3.0,64.7,3.2,63.7,2.8,1110.0
+2019,Canada,2021A000011124,Both sexes,Larynx [C32.0-C32.9],2021 Census population structure,69.4,3.0,69.9,3.2,68.9,2.8,1095.0
+2019,Canada,2021A000011124,Both sexes,Hodgkin lymphoma [9650-9667],2021 Census population structure,45.1,3.0,46.1,3.2,44.0,2.8,1125.0
+2019,Canada,2021A000011124,Both sexes,Other non-epithelial skin [C44.0-C44.9],2021 Census population structure,70.7,2.7,71.6,2.9,69.9,2.6,1000.0
+2019,Canada,2021A000011124,Both sexes,Intrahepatic bile ducts [C22.1],2021 Census population structure,71.1,2.6,71.8,2.8,70.5,2.5,950.0
+2019,Canada,2021A000011124,Both sexes,"Chronic myeloid leukemia [9863, 9875, 9876, 9945, 9946]",2021 Census population structure,65.5,2.4,66.5,2.6,64.6,2.2,880.0
+2019,Canada,2021A000011124,Both sexes,"Anus, anal canal and anorectum [C21.0-C21.8]",2021 Census population structure,66.7,2.4,67.4,2.5,66.0,2.2,875.0
+2019,Canada,2021A000011124,Both sexes,"Gum and other mouth [C03.0-C03.9, C05.0-C05.9, C06.0-C06.9]",2021 Census population structure,68.8,2.1,69.6,2.3,68.0,2.0,770.0
+2019,Canada,2021A000011124,Both sexes,Mesothelioma [9050-9055],2021 Census population structure,75.7,1.8,76.4,1.9,74.9,1.6,635.0
+2019,Canada,2021A000011124,Both sexes,Other leukemia,2021 Census population structure,66.4,1.7,67.7,1.8,65.1,1.6,620.0
+2019,Canada,2021A000011124,Both sexes,Salivary gland [C07.9-C08.9],2021 Census population structure,66.4,1.6,67.5,1.7,65.2,1.4,570.0
+2019,Canada,2021A000011124,Both sexes,Other urinary organs [C68.0-C68.9],2021 Census population structure,73.1,1.6,74.0,1.7,72.3,1.5,575.0
+2019,Canada,2021A000011124,Both sexes,Gallbladder [C23.9],2021 Census population structure,72.8,1.5,73.6,1.6,72.0,1.4,545.0
+2019,Canada,2021A000011124,Both sexes,"Acute lymphocytic leukemia [9826, 9835-9836;C42.0, 9811-9819, 9837;C42.1, 9811-9819, 9837;C42.4, 9811-9819, 9837]",2021 Census population structure,29.8,1.4,31.7,1.5,27.8,1.3,540.0
+2019,Canada,2021A000011124,Both sexes,"Other endocrine [C37.9, C74.0-C74.9, C75.0-C75.9]",2021 Census population structure,54.1,1.2,55.8,1.3,52.4,1.1,435.0
+2019,Canada,2021A000011124,Both sexes,Eye and orbit [C69.0-C69.9],2021 Census population structure,64.2,1.2,65.5,1.3,62.8,1.1,445.0
+2019,Canada,2021A000011124,Both sexes,"Other respiratory system [C30.0-C30.1, C31.0-C31.9, C33.9, C38.1-C38.8, C39.0-C39.9]",2021 Census population structure,63.2,1.2,64.6,1.3,61.8,1.1,435.0
+2019,Canada,2021A000011124,Both sexes,Lip [C00.0-C00.9],2021 Census population structure,72.7,1.0,73.7,1.1,71.6,0.9,365.0
+2019,Canada,2021A000011124,Both sexes,Bones and joints [C40.0-C41.9],2021 Census population structure,48.4,1.0,50.5,1.1,46.3,0.9,375.0
+2019,Canada,2021A000011124,Both sexes,Oropharynx [C10.0-C10.9],2021 Census population structure,65.6,0.8,66.7,0.9,64.5,0.7,295.0
+2019,Canada,2021A000011124,Both sexes,Floor of mouth [C04.0-C04.9],2021 Census population structure,67.2,0.7,68.3,0.8,66.1,0.6,260.0
+2019,Canada,2021A000011124,Both sexes,Ureter [C66.9],2021 Census population structure,75.5,0.7,76.5,0.8,74.5,0.6,260.0
+2019,Canada,2021A000011124,Both sexes,Penis [C60.0-C60.9],2021 Census population structure,68.8,0.7,70.3,0.8,67.3,0.6,250.0
+2019,Canada,2021A000011124,Both sexes,Nasopharynx [C11.0-C11.9],2021 Census population structure,59.5,0.7,60.9,0.8,58.0,0.7,275.0
+2019,Canada,2021A000011124,Both sexes,"Hypopharynx [C12.9, C13.0-C13.9]",2021 Census population structure,68.5,0.6,69.6,0.7,67.4,0.5,225.0
+2019,Canada,2021A000011124,Both sexes,"Uterus, not otherwise specified [C55.9]",2021 Census population structure,69.6,0.4,71.9,0.4,67.3,0.3,135.0
+2019,Canada,2021A000011124,Both sexes,"Cranial nerves and other nervous system [C71.0-C71.9, 9530-9539; C70.0-C70.9, C72.0-C72.9]",2021 Census population structure,49.9,0.4,53.7,0.4,46.2,0.3,140.0
+2019,Canada,2021A000011124,Both sexes,Kaposi sarcoma [9140],2021 Census population structure,67.0,0.2,70.1,0.3,64.0,0.2,85.0
+2019,Canada,2021A000011124,Both sexes,Other male genital organs [C63.0-C63.9],2021 Census population structure,71.1,0.2,74.2,0.2,67.9,0.1,65.0

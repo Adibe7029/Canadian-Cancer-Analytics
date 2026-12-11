@@ -1,0 +1,18 @@
+geography,total_records,missing_values,missing_pct
+Yukon,38304,22305.0,58.23
+Northwest Territories,38304,21819.0,56.96
+Nunavut,38304,20496.0,53.51
+Prince Edward Island,38304,18434.0,48.13
+Newfoundland and Labrador,38304,12625.0,32.96
+Nova Scotia,38304,11052.0,28.85
+New Brunswick,38304,9077.0,23.7
+Saskatchewan,38304,7082.0,18.49
+Manitoba,38304,5604.0,14.63
+Canada (excluding Quebec),38304,4802.0,12.54
+Canada,38304,4788.0,12.5
+Alberta,38304,2009.0,5.24
+British Columbia,38304,1091.0,2.85
+Ontario,38304,375.0,0.98
+Quebec,38304,125.0,0.33
+Canada (excluding Quebec and Nova Scotia),38304,35.0,0.09
+Canada (excluding Nova Scotia),38304,7.0,0.02

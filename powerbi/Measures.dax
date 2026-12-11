@@ -1,0 +1,12 @@
+Total New Cases = SUM(FactCancerWide[new_cases])
+Average Incidence Rate = AVERAGE(FactCancerWide[incidence_rate])
+Average Age at Diagnosis = AVERAGE(FactCancerWide[average_age_at_diagnosis])
+Incidence Rate CI Lower = AVERAGE(FactCancerWide[incidence_rate_ci_low])
+Incidence Rate CI Upper = AVERAGE(FactCancerWide[incidence_rate_ci_high])
+Incidence Rate CI Width = [Incidence Rate CI Upper] - [Incidence Rate CI Lower]
+Latest Reporting Year = MAX(FactCancerWide[reporting_year])
+Prior Year Incidence Rate =
+VAR Y = MAX(FactCancerWide[reporting_year])
+RETURN CALCULATE([Average Incidence Rate],FILTER(ALL(FactCancerWide[reporting_year]),FactCancerWide[reporting_year]=Y-1))
+Incidence Rate YoY % = DIVIDE([Average Incidence Rate]-[Prior Year Incidence Rate],[Prior Year Incidence Rate])
+

@@ -1,0 +1,14 @@
+reporting_year,geography,geography_id,sex,cancer_type,population_structure,average_age_at_diagnosis,incidence_rate,age_ci_high,incidence_rate_ci_high,age_ci_low,incidence_rate_ci_low,new_cases
+2023,Nunavut,2021A000262,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,62.0,650.6,64.6,807.8,59.3,493.3,95.0
+2023,Newfoundland and Labrador,2021A000210,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,67.8,644.0,68.1,663.6,67.5,624.4,4255.0
+2023,Quebec,2021A000224,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,68.9,628.8,68.9,633.8,68.8,623.8,60140.0
+2023,Saskatchewan,2021A000247,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,67.8,591.4,68.1,605.7,67.5,577.2,6660.0
+2019,Nova Scotia,2021A000212,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,68.0,587.6,68.3,602.1,67.8,573.2,6355.0
+2023,Ontario,2021A000235,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,67.2,578.9,67.2,582.7,67.1,575.1,89115.0
+2023,Prince Edward Island,2021A000211,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,68.6,576.8,69.2,611.6,68.0,542.1,1070.0
+2023,Manitoba,2021A000246,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,67.7,570.9,68.0,583.8,67.5,558.0,7520.0
+2023,New Brunswick,2021A000213,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,68.6,567.4,68.8,582.4,68.3,552.3,5525.0
+2023,Alberta,2021A000248,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,66.1,540.3,66.3,547.6,66.0,533.1,21665.0
+2023,British Columbia,2021A000259,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,68.8,525.9,69.0,531.9,68.7,520.0,30090.0
+2023,Northwest Territories,2021A000261,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,61.7,506.0,63.6,586.3,59.8,425.8,170.0
+2023,Yukon,2021A000260,Both sexes,"Total, all primary sites of cancer [C00.0-C80.9]",2021 Census population structure,65.8,498.5,67.3,570.1,64.3,426.9,195.0

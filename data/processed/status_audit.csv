@@ -1,0 +1,22 @@
+characteristic,status,records
+Average age at diagnosis,..,14183
+Average age at diagnosis,x,12927
+Average age at diagnosis,,65914
+Cancer incidence rate,..,2212
+Cancer incidence rate,x,12927
+Cancer incidence rate,,77885
+"High 95% confidence interval, average age at diagnosis",..,14183
+"High 95% confidence interval, average age at diagnosis",x,12927
+"High 95% confidence interval, average age at diagnosis",,65914
+"High 95% confidence interval, cancer incidence rate",..,2212
+"High 95% confidence interval, cancer incidence rate",x,12927
+"High 95% confidence interval, cancer incidence rate",,77885
+"Low 95% confidence interval, average age at diagnosis",..,14183
+"Low 95% confidence interval, average age at diagnosis",x,12927
+"Low 95% confidence interval, average age at diagnosis",,65914
+"Low 95% confidence interval, cancer incidence rate",..,2212
+"Low 95% confidence interval, cancer incidence rate",x,12927
+"Low 95% confidence interval, cancer incidence rate",,77885
+Number of new cancer cases,..,2052
+Number of new cancer cases,x,12927
+Number of new cancer cases,,78045

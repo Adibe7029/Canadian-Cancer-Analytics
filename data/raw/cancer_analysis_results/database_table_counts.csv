@@ -1,0 +1,8 @@
+table_name,row_count
+stg_cancer_statistics,651168
+dim_year,0
+dim_geography,0
+dim_sex,0
+dim_cancer_type,0
+dim_characteristic,0
+fact_cancer_statistics,0

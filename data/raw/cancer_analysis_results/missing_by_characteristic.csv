@@ -1,0 +1,8 @@
+characteristic,total_records,missing_values,populated_values,missing_pct
+Average age at diagnosis,93024,27110.0,65914.0,29.14
+"High 95% confidence interval, average age at diagnosis",93024,27110.0,65914.0,29.14
+"Low 95% confidence interval, average age at diagnosis",93024,27110.0,65914.0,29.14
+Cancer incidence rate,93024,15139.0,77885.0,16.27
+"High 95% confidence interval, cancer incidence rate",93024,15139.0,77885.0,16.27
+"Low 95% confidence interval, cancer incidence rate",93024,15139.0,77885.0,16.27
+Number of new cancer cases,93024,14979.0,78045.0,16.1
