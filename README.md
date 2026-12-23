@@ -1,6 +1,6 @@
 # Canadian Cancer Analytics Project
 
-- `data/raw/13100747.csv`: untouched source file (also supplied separately in the chat).
+- `data/raw/13100747.csv`: untouched source file 
 - `data/processed/`: standardized long and wide CSVs, quality profile and analytical extracts.
 - `excel/Cancer_Analytics.xlsx`: workbook with source data, analytical table, summaries and quality sheets.
 - `mysql/`: MySQL 8 schema, load process and analytical queries.
